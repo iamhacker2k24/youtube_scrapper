@@ -10,8 +10,6 @@ npm install transcription-yt
 
 ## Usage
 
-Make sure your project uses ES Modules (`"type": "module"` in `package.json`).
-
 ```js
 import ytExtract from "transcription-yt";
 
