@@ -1,6 +1,6 @@
 {
   "name": "transcription-yt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Interactive CLI tool to scrap yt video info and subtittle ",
   "type": "module",
   "main": "index.js",
