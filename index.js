@@ -7,7 +7,7 @@ function isYouTubeLink(text) {
     return regex.test(text.trim());
 }
 
-const main = async (yt_url) => {
+const ytExtract = async (yt_url) => {
     const verifyYtLink = isYouTubeLink(yt_url)
     if (!verifyYtLink) { return "pls add a yt link " }
 
@@ -15,6 +15,7 @@ const main = async (yt_url) => {
         const descriptionData = await description(yt_url)
         const subtitlesData = await subtitles(yt_url)
         console.log(descriptionData)
+        //this will return two type of extractions
         return { descriptionData, subtitlesData }
 
     } catch (error) {
@@ -23,5 +24,5 @@ const main = async (yt_url) => {
 
 }
 
-export default main;
+export default ytExtract;
 
